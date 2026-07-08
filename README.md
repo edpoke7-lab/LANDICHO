@@ -1,2 +1,7 @@
-# IHIS-Configuration-Management-Demo
-Configuration Management demonstration for Integrated Hospital Information System
+Contributor Update
+
+Contributor Name: 
+
+Feature Added:
+- Digital Library Dashboard
+- 
